@@ -1,0 +1,19 @@
+Origin: Flux
+Label: Flux
+Codename: jammy
+Date: Thu, 16 Jul 2026 18:29:29 UTC
+Architectures: amd64
+Components: main
+Description: Flux apt repository (Ubuntu 22.04)
+MD5Sum:
+ 298743d8a98da0660c94a7ec3c29f6f6 460 main/binary-amd64/Packages
+ 82a0ffdf5b9884350642284815767d0f 357 main/binary-amd64/Packages.gz
+ 2c3260558801681db93032dd07a07247 109 main/binary-amd64/Release
+SHA1:
+ 7341f136109d9c131cf28828114ec74b30bcaf6c 460 main/binary-amd64/Packages
+ 2b64f7b17a4a21fad2a7552897f9cf6f660a2d7d 357 main/binary-amd64/Packages.gz
+ c247d5cfadea05b1676b2b2fb799470bedafbf0c 109 main/binary-amd64/Release
+SHA256:
+ 55fffcf91055b80495893a8b4fc8f41e14f6ab67316f60e12dde3666d95dae91 460 main/binary-amd64/Packages
+ 6cd7b59218421833df06f01f5f70a94caa0460c1a74abd9e52d8ace28c2adc66 357 main/binary-amd64/Packages.gz
+ 969eaf52b92e408d390ff9728335a9e0601170764a606f3b8b55007cfb90ec10 109 main/binary-amd64/Release

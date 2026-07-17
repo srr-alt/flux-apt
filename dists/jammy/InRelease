@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Flux
+Label: Flux
+Codename: jammy
+Date: Thu, 16 Jul 2026 18:29:29 UTC
+Architectures: amd64
+Components: main
+Description: Flux apt repository (Ubuntu 22.04)
+MD5Sum:
+ 298743d8a98da0660c94a7ec3c29f6f6 460 main/binary-amd64/Packages
+ 82a0ffdf5b9884350642284815767d0f 357 main/binary-amd64/Packages.gz
+ 2c3260558801681db93032dd07a07247 109 main/binary-amd64/Release
+SHA1:
+ 7341f136109d9c131cf28828114ec74b30bcaf6c 460 main/binary-amd64/Packages
+ 2b64f7b17a4a21fad2a7552897f9cf6f660a2d7d 357 main/binary-amd64/Packages.gz
+ c247d5cfadea05b1676b2b2fb799470bedafbf0c 109 main/binary-amd64/Release
+SHA256:
+ 55fffcf91055b80495893a8b4fc8f41e14f6ab67316f60e12dde3666d95dae91 460 main/binary-amd64/Packages
+ 6cd7b59218421833df06f01f5f70a94caa0460c1a74abd9e52d8ace28c2adc66 357 main/binary-amd64/Packages.gz
+ 969eaf52b92e408d390ff9728335a9e0601170764a606f3b8b55007cfb90ec10 109 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEr5qwhh774Pd+4ZOWDSep+jRf0/sFAmpZIwkACgkQDSep+jRf
+0/vvvg//RcPxTRi03GMfl1jB0s4/+apzuuveoXj7CD+cQtcvsnMrQwct19UKEaII
+MA5rR8GNm6coe1ka5r8KeWoLBo5bkhTVi0QzPLsyY+EPro1+26/Y9Hew54Llqxzt
+tGSvE8Ay56lGmucITJYTqhqqVgbQ/t7cNJW9Qd6tDOeYWFK+5ixxLRw3R0kUN7sg
+7FMm6JERsC2kaM/8SFteKkxhEgqCA/N5ssN73DZEYOM3333OOTq9EV24yM6rbZSn
+r7vw0f2FxGqVauJV5xJXWzax4YFk6XsHIj6JZxQ2l0O+ZalskqjCLy10lOVqqtDD
+yH9nDSRSvm2b+wWyJpD5v0TcvdYYntGUjkUOB3C5dO6TTah9pZz5KN8oxjDwIoc5
+EMZ+9OfsJAW2UJU1e2eLgGJeWKT+acg7aWQq8akOl3Ns91/9f+l6OtOXbU1Cxwkb
+SVLM7nQErU2SmS+0DYqOvAaaANugJCQOZb8e3WKQg3ppbEzvbbA3iWM7m8UgTeWV
+J6AzhLQs4w9o8qWRzmjPYeapCQlFmY8mkue/DFlMzjoUhRyhTHwt7YJjVQIeVg4X
+xp+0PPL0qEVrZBApqHWjnAdJC+8/ZkpN76DnGb1WpDHA9E1uKuDGlEMl2E9SGIX+
+d/zhFbs/7Zh95I+fiLi/Jk2LMc5DGWeIBd+rngqlAHFJcFgD0G8=
+=eyab
+-----END PGP SIGNATURE-----

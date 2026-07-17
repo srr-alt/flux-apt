@@ -1,0 +1,16 @@
+Package: flux
+Version: 0.2.6+trixie
+Architecture: amd64
+Installed-Size: 32368
+Maintainer: you
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/f/flux/flux_0.2.6+trixie_amd64.deb
+Size: 10548044
+SHA256: 067c98573f0faa6b83b2aee7927f46f9e97ccd772f05d0b121bff0e1606e11eb
+SHA1: 15377d5174f51b741bf0dc3056a997fa176285fb
+MD5sum: a7cd697f893c088ce3e5b656d63857f1
+Description: A Tauri App
+ (none)
+

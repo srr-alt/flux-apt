@@ -1,0 +1,19 @@
+Origin: Flux
+Label: Flux
+Codename: trixie
+Date: Thu, 16 Jul 2026 18:30:03 UTC
+Architectures: amd64
+Components: main
+Description: Flux apt repository (Debian 13)
+MD5Sum:
+ 92cd2425ec04619780305b7b05115699 462 main/binary-amd64/Packages
+ a4d6a812e002ed59e061866b347028b2 356 main/binary-amd64/Packages.gz
+ 4c791232a714a26bc96b5751f8972876 106 main/binary-amd64/Release
+SHA1:
+ 86e4975977a77f649f2e7db755a16aeab35ec87c 462 main/binary-amd64/Packages
+ b131c67624271fd33508f95bfb6f9ce7229c6697 356 main/binary-amd64/Packages.gz
+ 7b091f7809f2bf742d738dad53b4389859f7b26b 106 main/binary-amd64/Release
+SHA256:
+ 194176fb2dac5b273bc3d7c1cdde487738530ffecd57a68b0c61a0084b2c7e80 462 main/binary-amd64/Packages
+ 0d2a051f02e56609433f35d5e338e61e4d57547d66f76ceeb5bf7f5aeffa87a3 356 main/binary-amd64/Packages.gz
+ f680e10e252d401d28f3e9a51fd4bf3b422f153968cd23fa7b66b067f39427bb 106 main/binary-amd64/Release

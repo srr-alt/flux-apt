@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Flux
+Label: Flux
+Codename: resolute
+Date: Thu, 16 Jul 2026 18:29:53 UTC
+Architectures: amd64
+Components: main
+Description: Flux apt repository (Ubuntu 26.04)
+MD5Sum:
+ bd30c39db250819328c14e6f27b0dfb4 466 main/binary-amd64/Packages
+ 3767f97f0ad14042e74e4cc8b71b8e5f 357 main/binary-amd64/Packages.gz
+ 876359efa74aaa6fd2438210773232a2 109 main/binary-amd64/Release
+SHA1:
+ 03c1ec7c9fb5fa0f3587f146f475686956d22e3a 466 main/binary-amd64/Packages
+ 67deee328c077307a481a227a2d8fe67fb5939e7 357 main/binary-amd64/Packages.gz
+ d9282f6fd998f6a0f624950c7b00f66204ef71cf 109 main/binary-amd64/Release
+SHA256:
+ 33ffea9c322f88c4787555f83ccf79fe0c336c4f4ee1e3c160d99f9db81d923f 466 main/binary-amd64/Packages
+ c54c2f2068053759cc9afdec2a048596b474407aae3f27a746f244c7a482459d 357 main/binary-amd64/Packages.gz
+ 0020abfc35069104712443b824407cb068aaa6a1ba79538b39534f8202952892 109 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEr5qwhh774Pd+4ZOWDSep+jRf0/sFAmpZIyEACgkQDSep+jRf
+0/sO4A//ez6RRbhvlHILAyAAWSRDZWa+qTR1+/wD7I0keb0pMvKWLQ1FDpDynAw4
+yCn90LGPQkQMyCYyCMpprUa4xFIYz37uQPZ9AqC0kKS93i0jRtWBOBHbfN8dDpgj
+JxPqbCpy1GBlFOdtj4vJwA1URhmlcBWmtzlZgM1dtPJtQhh7uzOVgEfIPkOotTnE
+O61HV+z75aqhqIWyw7Tjhu2C/tCVDNshIM025l07Z6mWypiO72vwmWbQLWQ28Tn2
+xz4sFrgHMow3RbOR84jdsDLbAyAdl0ru11LmBoHtFE2X99w9hCMQaXYyKxWjYA6V
+TDkszgyMZYq4aOlz8nhHyDnQcMmGMJwxvImYKJfLUScoqEu4xHMQ03RBV8o0uYf3
+ssXmCn0JpGOIUcmO/YoFEhHHtM6RWbznZydCboWbIL2cLIiDDGxVV2Xd2hYRrCuT
+sO+S5+T6IjZYnt45wCY4oheFN566H1yCIeowRJYl3l3eMuItcGDXXZYyIXtfZ6EY
+5v7J9nOim1mmZWwHkSrotKT6iqHqv3VmHl5X4DZkA1TStfrjoznibWi6KzRDMI/0
+i/jKqQRKsTL67pOnz9IMqJfqmFOcYNcGaUBlERhTKyrkfgRgHEnDji9jR3hrH5It
+wVvkTSp1xnAUi8tLXLoZCDB4gqNDXfpBNwLNX+G6oKA93cFNFP8=
+=aysr
+-----END PGP SIGNATURE-----

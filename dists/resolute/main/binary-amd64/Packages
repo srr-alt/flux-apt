@@ -1,0 +1,16 @@
+Package: flux
+Version: 0.2.6+resolute
+Architecture: amd64
+Installed-Size: 29936
+Maintainer: you
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/f/flux/flux_0.2.6+resolute_amd64.deb
+Size: 10797264
+SHA256: 7f089c0b3316553eb19bf7c9e82e5ce3d9bb54b40a779daaf9a50f98c24317c9
+SHA1: bf4b3c9f0df01fa86f505426e9daedb07252a0f1
+MD5sum: fb0de591da5b735e3b3c50102647fc03
+Description: A Tauri App
+ (none)
+

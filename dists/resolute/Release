@@ -1,0 +1,19 @@
+Origin: Flux
+Label: Flux
+Codename: resolute
+Date: Thu, 16 Jul 2026 18:29:53 UTC
+Architectures: amd64
+Components: main
+Description: Flux apt repository (Ubuntu 26.04)
+MD5Sum:
+ bd30c39db250819328c14e6f27b0dfb4 466 main/binary-amd64/Packages
+ 3767f97f0ad14042e74e4cc8b71b8e5f 357 main/binary-amd64/Packages.gz
+ 876359efa74aaa6fd2438210773232a2 109 main/binary-amd64/Release
+SHA1:
+ 03c1ec7c9fb5fa0f3587f146f475686956d22e3a 466 main/binary-amd64/Packages
+ 67deee328c077307a481a227a2d8fe67fb5939e7 357 main/binary-amd64/Packages.gz
+ d9282f6fd998f6a0f624950c7b00f66204ef71cf 109 main/binary-amd64/Release
+SHA256:
+ 33ffea9c322f88c4787555f83ccf79fe0c336c4f4ee1e3c160d99f9db81d923f 466 main/binary-amd64/Packages
+ c54c2f2068053759cc9afdec2a048596b474407aae3f27a746f244c7a482459d 357 main/binary-amd64/Packages.gz
+ 0020abfc35069104712443b824407cb068aaa6a1ba79538b39534f8202952892 109 main/binary-amd64/Release
